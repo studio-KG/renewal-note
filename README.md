@@ -2,8 +2,10 @@
 
 기업 총무·경영지원 담당자를 위한 **계약·보험·리스·법정점검 갱신 관리** 데모 및 무료 베타 체험단 신청 페이지입니다.
 
-- **소개·베타 신청**: [`index.html`](index.html)
-- **라이브 데모**: [`demo.html`](demo.html) — 엑셀(.xlsx)/CSV 일괄 이관, 1클릭 A4 인수인계 리포트(인쇄/PDF·HTML·CSV)
+- **라이브 페이지(소개·베타 신청)**: https://studio-kg.github.io/renewal-note/
+- **라이브 데모**: https://studio-kg.github.io/renewal-note/demo.html — 엑셀(.xlsx)/CSV 일괄 이관, 1클릭 A4 인수인계 리포트(인쇄/PDF·HTML·CSV)
+- **디스콰이엇 프로덕트**: https://disquiet.io/products/7c4c52c3-9dfd-4457-ae4a-a32a1ff9c9d4
+- **베타 모집 글**: https://disquiet.io/posts/A2C6A3
 
 ## 구성
 
